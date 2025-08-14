@@ -1,0 +1,17 @@
+{
+  "name": "mortrp-bot",
+  "version": "1.0.0",
+  "description": "Simple Discord bot that replies with a link when someone types !mortrp. Ready for Railway.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.15.3",
+    "dotenv": "^16.4.5"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
